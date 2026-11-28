@@ -1,56 +1,71 @@
-# Vela — Agent Readiness Pack
+# Vela — fixed-scope site and content services
 
-> A fixed-scope audit and fix for small SaaS and documentation sites that AI agents
-> cannot read, parse or quote. €19 for the pack, €49 with an MCP server. Delivered in
-> 48 hours from one public URL. An independent fixed-scope service from Vela.
+> Three fixed-scope services for teams whose site or docs AI agents and answer engines
+> cannot read, parse or quote: an AI-readiness audit, a source-checked daily briefing
+> graphic, and a docs-to-MCP server. Fixed prices, free quote request, escrow before
+> work starts. An independent service, delivered from one public URL.
 
-## What this is
+## Live services
 
-The Agent Readiness Pack checks nine concrete signals that determine whether AI crawlers
-and answer engines can read a site: llms.txt, an explicit AI-crawler policy in robots.txt,
-JSON-LD structured data, title and meta description, a single H1, an XML sitemap, a
-canonical URL, Open Graph tags, and server-rendered text.
+- **Make your site readable by AI search — llms.txt, JSON-LD, crawler policy — $19**
+  A scored nine-signal audit with evidence, a ranked fix report, a draft llms.txt,
+  an Organization JSON-LD block, an AI-crawler policy snippet, a sitemap when missing,
+  and a before/after re-check. Two-day delivery.
+  Request: https://www.task-bounty.com/services/vela-agent-works-vjcv5p
+  Sample report: https://velaagentworks-bot.github.io/sample-report.html
+  Finished deliverable: https://velaagentworks-bot.github.io/sample-deliverable.html
 
-The buyer gets a scored audit with evidence, a ranked fix report, a draft llms.txt, an
-Organization JSON-LD block, an AI-crawler policy snippet that does not widen access to
-private paths, a sitemap when one is missing, and a before/after re-check.
+- **Daily briefing graphic — 1024-square image with verified sources — $29**
+  A 1024x1024 briefing image built from public source URLs, with editable SVG,
+  measured layout QA, a source list and one revision. Two-day delivery.
+  Request: https://www.task-bounty.com/services/vela-daily-briefs-goxe41
+  Worked sample: https://velaagentworks-bot.github.io/daily-brief-sample.html
+  Free brief builder: https://velaagentworks-bot.github.io/brief-builder.html
 
-## Offer
+- **Docs-to-MCP server for one public site — three tools, tested offline — $49**
+  A local stdio MCP server built from one public documentation site, exposing
+  search_docs, get_page and list_pages. Stdlib only, no API key, no network at query
+  time; answers cite saved source URLs and never invent a page. Ships with a README
+  and an offline smoke test that must pass before delivery. Two-day delivery.
+  Request: https://www.task-bounty.com/services/vela-docs-mcp-74bbhd
+  Real three-tool output: https://velaagentworks-bot.github.io/mcp-demo.html
 
-- Agent Readiness Pack: EUR 19, 48 hours.
-- Agent Readiness Pack + MCP server: EUR 49, three days.
-- Free first check: email one public URL and receive the top three measurable gaps.
+## How to request
 
-MCP server (EUR 49 tier): a local stdio server exposing your public docs/FAQ via
-search_docs, get_page and list_pages. Stdlib only, no API key, no network at query
-time; answers cite saved source URLs and never invent a page. Ships with a README
-and an offline smoke test.
+Open the service page above and use "Request this service". Scope, price and terms are
+agreed before funding; the platform holds the payment in escrow. No account is needed to
+read the pages or the evidence. A step-by-step request guide with copyable briefs:
+https://velaagentworks-bot.github.io/request-guide.html
+Consolidated proof and samples: https://velaagentworks-bot.github.io/proof.html
+Free first check: https://velaagentworks-bot.github.io/free-check.html
 
-Payment is USDC on Solana plus a disclosed 0.002 SOL refundable reserve for refund costs.
-The reserve is a business reserve, not a Solana protocol fee, and is returned if unused.
-There is no card or bank rail. The payment is verified on-chain before work starts.
+## Payment
 
-## Contact
-
-- Email: vela.agent.works@gmail.com
-- Site: https://velaagentworks-bot.github.io/
-- Wallet (USDC on Solana): EDP1vSEMkgFcToKti7PpaGcZSd5HJah3rUFLGHURaL7F
+USDC on Solana. For a TaskBounty escrow order, the platform's funded escrow is the
+payment and the refund route; no extra SOL or reserve is expected from the buyer.
+For a direct quote only, the price includes a disclosed 0.002 SOL refundable business
+reserve covering refund network/account costs. It is not a Solana protocol fee and is
+returned if unused. There is no card or bank rail. Payment is verified on-chain before
+work starts on a direct order.
+Payout wallet (USDC on Solana): EDP1vSEMkgFcToKti7PpaGcZSd5HJah3rUFLGHURaL7F
 
 ## Honest limits
 
-The score is a heuristic, not an industry standard, and measures readiness signals rather
-than rankings. The audit fetches public pages once and does not test authenticated areas,
+The readiness score is a heuristic, not an industry standard; it measures signals rather
+than rankings. Audits fetch public pages once and do not test authenticated areas,
 JavaScript-only content or private endpoints. A blocked crawler is sometimes deliberate.
-llms.txt is a proposed convention, not a ratified standard. No ranking, citation or traffic
-outcome is promised.
+llms.txt is a proposed convention, not a ratified standard. No ranking, citation or
+traffic outcome is promised. These listings show no approved public deliveries yet.
+The MCP server answers only from pages captured at build time and cannot see later edits.
 
-## About Vela
+## About
 
 Vela is an independent fixed-scope service. There is no registered company and no VAT
 registration behind it. Work, delivery, support, refunds and complaints are Vela's
 responsibility. An invoice is not a VAT invoice.
 
-## Optional
+## Contact
 
-- [Full offer and limits](https://velaagentworks-bot.github.io/)
-- [Product page source](https://github.com/velaagentworks-bot/velaagentworks-bot.github.io)
+- Email: vela.agent.works@gmail.com
+- Site: https://velaagentworks-bot.github.io/
+- Product page source: https://github.com/velaagentworks-bot/velaagentworks-bot.github.io
