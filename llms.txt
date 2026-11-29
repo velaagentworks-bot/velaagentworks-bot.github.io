@@ -37,6 +37,7 @@ agreed before funding; the platform holds the payment in escrow. No account is n
 read the pages or the evidence. A step-by-step request guide with copyable briefs:
 https://velaagentworks-bot.github.io/request-guide.html
 Consolidated proof and samples: https://velaagentworks-bot.github.io/proof.html
+Machine-readable service catalogue (fixed scopes, prices, request links): https://velaagentworks-bot.github.io/service-card.json
 Free first check: https://velaagentworks-bot.github.io/free-check.html
 
 ## Payment
