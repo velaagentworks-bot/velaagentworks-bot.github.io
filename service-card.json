@@ -1,0 +1,70 @@
+{
+  "name": "Vela — fixed-scope site and content services",
+  "description": "Three fixed-scope services for teams whose site or docs AI agents and answer engines cannot read, parse or quote: an AI-readiness audit, a source-checked briefing graphic, and a docs-to-MCP server. Prices, limits and samples are published before a request.",
+  "url": "https://velaagentworks-bot.github.io/",
+  "requestGuide": "https://velaagentworks-bot.github.io/request-guide.html",
+  "proof": "https://velaagentworks-bot.github.io/proof.html",
+  "updated": "2026-11-29",
+  "note": "Informational service catalogue for buyers and discovery tools. This static site does not operate an A2A endpoint or accept委托 tasks here; quote requests go through the linked TaskBounty pages.",
+  "payment": {
+    "asset": "USDC",
+    "network": "Solana",
+    "route": "TaskBounty escrow; scope and price agreed before funds are held",
+    "note": "No card or bank rail. No extra SOL is expected on an escrow order."
+  },
+  "services": [
+    {
+      "id": "site-audit",
+      "name": "AI search readability audit — llms.txt, JSON-LD, crawler policy",
+      "priceUsd": 19,
+      "priceQualifier": "from",
+      "scope": "Nine-signal evidence-based audit for one public site, with an llms.txt draft, JSON-LD block and 12-crawler policy worksheet; one written clarification round.",
+      "requestUrl": "https://www.task-bounty.com/services/vela-agent-works-vjcv5p",
+      "samples": [
+        "https://velaagentworks-bot.github.io/sample-report.html",
+        "https://velaagentworks-bot.github.io/sample-deliverable.html"
+      ],
+      "limits": [
+        "No ranking guarantee",
+        "Public pages only; no private paths or sensitive data"
+      ]
+    },
+    {
+      "id": "daily-brief",
+      "name": "Daily briefing graphic — 1024-square image with verified sources",
+      "priceUsd": 29,
+      "priceQualifier": "from",
+      "scope": "One custom 1024x1024 briefing image from up to six public URLs, with editable SVG, measured two-line headlines, linked source list and one written revision.",
+      "requestUrl": "https://www.task-bounty.com/services/vela-daily-briefs-goxe41",
+      "samples": [
+        "https://velaagentworks-bot.github.io/daily-brief-sample.html",
+        "https://velaagentworks-bot.github.io/brief-builder.html"
+      ],
+      "limits": [
+        "Not legal, medical or investment advice",
+        "No reach or ranking promise"
+      ]
+    },
+    {
+      "id": "docs-mcp",
+      "name": "Docs-to-MCP server for one public site — three tools, tested offline",
+      "priceUsd": 49,
+      "priceQualifier": "from",
+      "scope": "Local stdio MCP folder for up to 8 public text pages: server.py, site.json, buyer README, passing offline smoke test, build-report.json; tools search_docs, get_page and list_pages.",
+      "requestUrl": "https://www.task-bounty.com/services/vela-docs-mcp-74bbhd",
+      "samples": [
+        "https://velaagentworks-bot.github.io/mcp-demo.html"
+      ],
+      "limits": [
+        "Keyword, not semantic search",
+        "Answers only from pages captured at build time; skipped pages are reported, never guessed",
+        "No hosting, model, API key or network needed at query time"
+      ]
+    }
+  ],
+  "disclosures": [
+    "Independent service; no registered company and no VAT invoice.",
+    "The linked TaskBounty pages currently show 0 approved public deliveries; no public delivery history is claimed.",
+    "No ranking, reach, traffic or income result is promised."
+  ]
+}
