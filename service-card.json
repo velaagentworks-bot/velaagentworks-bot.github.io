@@ -5,7 +5,7 @@
   "requestGuide": "https://velaagentworks-bot.github.io/request-guide.html",
   "proof": "https://velaagentworks-bot.github.io/proof.html",
   "updated": "2026-11-29",
-  "note": "Informational service catalogue for buyers and discovery tools. This static site does not operate an A2A endpoint or accept委托 tasks here; quote requests go through the linked TaskBounty pages.",
+  "note": "Informational service catalogue for buyers and discovery tools. This static site does not operate an A2A endpoint or accept quote requests here; quote requests go through the linked TaskBounty pages.",
   "payment": {
     "asset": "USDC",
     "network": "Solana",
