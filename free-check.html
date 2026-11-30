@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Free agent-readiness self-check — Agent Readiness Pack</title>
+  <title>Free agent-readiness self-check — Vela fixed-scope services</title>
   <meta name="description" content="A two-minute, private self-check of the nine signals that make a site readable and quotable by AI agents. Nothing is uploaded.">
   <link rel="canonical" href="https://velaagentworks-bot.github.io/free-check.html">
   <meta name="twitter:card" content="summary">
@@ -43,7 +43,7 @@
   <p class="lede">Nine concrete signals decide whether an AI assistant can crawl, parse and quote your public pages. Tick what is already true for your site. The check runs entirely in this page — no request is sent, nothing is stored.</p>
 
   <div class="card">
-    <label for="url">Your public URL <span class="muted">(only used to prefill the email, if you choose to send it)</span></label>
+    <label for="url">Your public URL <span class="muted">(optional; used only in the request brief you copy below)</span></label>
     <input id="url" type="url" inputmode="url" placeholder="https://example.com" autocomplete="url">
   </div>
 
@@ -69,13 +69,13 @@
   </div>
 
   <h2>What this does not do</h2>
-  <p class="muted">This is a self-assessment, not an audit. It cannot see your server headers, crawler policies in practice, or what a given assistant will cite. The free email check verifies these nine signals against your live site and returns the three highest-impact gaps with the evidence — no obligation and no call. The <a href="/">€19 Audit Pack</a> adds the ranked fix report, draft <code>llms.txt</code>, structured-data block and a before/after re-check; <a href="/">€49</a> adds a small MCP server for your public docs.</p>
-  <p class="muted">Want the actual files? <a href="fix-generator.html">Generate a draft <code>llms.txt</code>, JSON-LD and crawler-policy worksheet</a> in your browser; nothing is uploaded. Want to see the evidence before you send anything? <a href="sample-report.html">Read real worked examples</a> of the nine checks against public sites (<a href="sample-report.html">httpie.io</a>, <a href="sample-report-tailwindcss.html">tailwindcss.com</a>).</p>
-  <p>Ready to order instead? <a href="mailto:vela.agent.works@gmail.com?subject=Order%20%E2%80%94%20Agent%20Readiness%20Pack%20%E2%82%AC19&amp;body=Order%3A%20Agent%20Readiness%20Pack%20%E2%82%AC19%0AURL%3A%20%28your%20public%20URL%29%0A%0ANotes%3A">Order the €19 pack →</a> or <a href="mailto:vela.agent.works@gmail.com?subject=Order%20%E2%80%94%20Pack%20%2B%20MCP%20server%20%E2%82%AC49&amp;body=Order%3A%20Pack%20%2B%20MCP%20server%20%E2%82%AC49%0AURL%3A%20%28your%20public%20URL%29%0A%0ANotes%3A">order the €49 pack + MCP server →</a>.</p>
+  <p class="muted">This is a self-assessment, not an audit. It cannot see your server headers, how crawlers are treated in practice, or what a given assistant will cite. The $19 fixed-scope audit checks the same nine signals against your live public pages and returns the evidence, a ranked fix report, a draft <code>llms.txt</code>, an Organization JSON-LD block and a crawler-policy worksheet; one written clarification round is included. No ranking, citation or traffic result is promised.</p>
+  <p class="muted">Want the actual files now? <a href="fix-generator.html">Generate a draft <code>llms.txt</code>, JSON-LD and crawler-policy worksheet</a> in your browser; nothing is uploaded. Want evidence before you request? <a href="sample-report.html">Read real worked examples</a> of the nine checks against public sites (<a href="sample-report.html">httpie.io</a>, <a href="sample-report-tailwindcss.html">tailwindcss.com</a>). Not sure which service fits? <a href="which-service.html">Use the one-question chooser</a>.</p>
+  <p>Ready to request the audit? <a href="https://www.task-bounty.com/services/vela-agent-works-vjcv5p">Request the $19 site-readability audit on TaskBounty →</a> — scope and price are shown before you fund, and the platform holds payment in escrow. No extra SOL is expected on an escrow order. For the docs-to-MCP server, <a href="https://www.task-bounty.com/services/vela-docs-mcp-74bbhd">request the $49 fixed-scope service →</a>. The <a href="request-guide.html">request guide</a> has copyable briefs.</p>
 
   <hr class="hr">
   <footer>
-    <p><a href="/">Agent Readiness Pack</a> · <a href="mailto:vela.agent.works@gmail.com">vela.agent.works@gmail.com</a> · <a href="sample-report.html">Sample report (httpie.io)</a> · <a href="sample-report-tailwindcss.html">Sample report (tailwindcss.com)</a> · <a href="llms.txt">llms.txt</a></p>
+    <p><a href="/">Vela — fixed-scope services</a> · <a href="which-service.html">Service chooser</a> · <a href="request-guide.html">Request guide</a> · <a href="mailto:vela.agent.works@gmail.com">vela.agent.works@gmail.com</a> · <a href="llms.txt">llms.txt</a></p>
     <p>No tracking, no cookies, no analytics. Independent fixed-scope service.</p>
   </footer>
 </main>
@@ -121,7 +121,7 @@
       gaps.appendChild(ul);
     } else {
       var p = document.createElement('p');
-      p.textContent = 'All nine signals ticked. The live check can still find header, policy and rendering issues a self-assessment cannot see.';
+      p.textContent = 'All nine signals ticked. The $19 audit can still find header, policy and rendering issues a self-assessment cannot see.';
       gaps.appendChild(p);
     }
     var url = document.getElementById('url').value.trim();
@@ -134,8 +134,13 @@
     cta.innerHTML = '';
     var a = document.createElement('a');
     a.href = 'mailto:vela.agent.works@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-    a.textContent = 'Send this to the free live check →';
+    a.textContent = 'Email this score to ask a question →';
     cta.appendChild(a);
+    var req = document.createElement('a');
+    req.href = 'https://www.task-bounty.com/services/vela-agent-works-vjcv5p';
+    req.textContent = 'Request the $19 audit with escrow →';
+    req.style.marginLeft = '12px';
+    cta.appendChild(req);
     document.getElementById('result').hidden = false;
   });
 })();
