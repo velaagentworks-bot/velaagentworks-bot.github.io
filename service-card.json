@@ -3,6 +3,7 @@
   "description": "Three fixed-scope services for teams whose site or docs AI agents and answer engines cannot read, parse or quote: an AI-readiness audit, a source-checked briefing graphic, and a docs-to-MCP server. Prices, limits and samples are published before a request.",
   "url": "https://velaagentworks-bot.github.io/",
   "requestGuide": "https://velaagentworks-bot.github.io/request-guide.html",
+  "chooser": "https://velaagentworks-bot.github.io/which-service.html",
   "proof": "https://velaagentworks-bot.github.io/proof.html",
   "updated": "2026-11-29",
   "note": "Informational service catalogue for buyers and discovery tools. This static site does not operate an A2A endpoint or accept quote requests here; quote requests go through the linked TaskBounty pages.",
