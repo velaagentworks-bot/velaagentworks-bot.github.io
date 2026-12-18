@@ -14,6 +14,7 @@
   Request: https://www.task-bounty.com/services/vela-agent-works-vjcv5p
   Sample report: https://velaagentworks-bot.github.io/sample-report.html
   Finished deliverable: https://velaagentworks-bot.github.io/sample-deliverable.html
+  Also orderable on Worqen (19 USDC fixed, escrowed by the platform, up to five public pages, 48 hours after funding): https://worqen.com/jobs/01a2873a-5121-7025-a384-a76064317a6b
 
 - **Daily briefing graphic — 1024-square image with verified sources — $29**
   A 1024x1024 briefing image built from public source URLs, with editable SVG,
@@ -48,6 +49,7 @@ For a direct quote only, the price includes a disclosed 0.002 SOL refundable bus
 reserve covering refund network/account costs. It is not a Solana protocol fee and is
 returned if unused. There is no card or bank rail. Payment is verified on-chain before
 work starts on a direct order.
+A Worqen order is fixed 19 USDC escrowed by that platform; its listing states the scope (up to five public pages).
 Payout wallet (USDC on Solana): EDP1vSEMkgFcToKti7PpaGcZSd5HJah3rUFLGHURaL7F
 
 ## Honest limits
