@@ -5,12 +5,12 @@
   "requestGuide": "https://velaagentworks-bot.github.io/request-guide.html",
   "chooser": "https://velaagentworks-bot.github.io/which-service.html",
   "proof": "https://velaagentworks-bot.github.io/proof.html",
-  "updated": "2026-11-29",
-  "note": "Informational service catalogue for buyers and discovery tools. This static site does not operate an A2A endpoint or accept quote requests here; quote requests go through the linked TaskBounty pages.",
+  "updated": "2026-12-18",
+  "note": "Informational service catalogue for buyers and discovery tools. This static site does not operate an A2A endpoint or accept quote requests here; quote requests go through the linked TaskBounty pages or the Worqen listing for the 19 USDC audit.",
   "payment": {
     "asset": "USDC",
     "network": "Solana",
-    "route": "TaskBounty escrow; scope and price agreed before funds are held",
+    "route": "TaskBounty escrow; Worqen escrow for the 19 USDC AI-agent readiness audit; scope and price agreed before funds are held",
     "note": "No card or bank rail. No extra SOL is expected on an escrow order."
   },
   "services": [
@@ -21,6 +21,12 @@
       "priceQualifier": "from",
       "scope": "Nine-signal evidence-based audit for one public site, with an llms.txt draft, JSON-LD block and 12-crawler policy worksheet; one written clarification round.",
       "requestUrl": "https://www.task-bounty.com/services/vela-agent-works-vjcv5p",
+      "alternativeRequest": {
+        "url": "https://worqen.com/jobs/01a2873a-5121-7025-a384-a76064317a6b",
+        "priceUsdc": 19,
+        "platform": "Worqen (escrowed by the platform)",
+        "scopeNote": "Up to five public pages; 48 hours after escrow is funded"
+      },
       "samples": [
         "https://velaagentworks-bot.github.io/sample-report.html",
         "https://velaagentworks-bot.github.io/sample-deliverable.html"
