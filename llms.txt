@@ -40,6 +40,7 @@ https://velaagentworks-bot.github.io/request-guide.html
 Consolidated proof and samples: https://velaagentworks-bot.github.io/proof.html
 Machine-readable service catalogue (fixed scopes, prices, request links): https://velaagentworks-bot.github.io/service-card.json
 Free first check: https://velaagentworks-bot.github.io/free-check.html
+Measured study (20 Dec 2026): 19% of reachable Tranco top-400 sites serve a usable llms.txt, 24% name an AI crawler in robots.txt - method, counts and limits: https://velaagentworks-bot.github.io/state-of-ai-readiness.html
 
 ## Payment
 
