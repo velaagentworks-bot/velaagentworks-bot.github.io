@@ -104,6 +104,17 @@ footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--line);font-si
 <p><strong>Total requested:</strong> 600 USDC in USDC on Base, paid against milestones. Usage/commercial terms and the full proposal are in <a href="https://github.com/Arrow-air/dao-gbc/issues/3">issue #3</a>.</p>
 </div>
 
+<h2>Free starter pack (review copy)</h2>
+<div class="card">
+<p>To make the proposal concrete, we generated a review-copy <code>llms.txt</code> covering 71 durable pages across projects, grants and bounties, governance, community and reference, plus a 21-page <code>llms-full.txt</code> starter and a minimal <code>Organization</code> + <code>WebSite</code> JSON-LD snippet.</p>
+<ul>
+<li><a href="arrowair-starter/llms.txt">llms.txt draft</a> (11.5 KB, 71 links)</li>
+<li><a href="arrowair-starter/llms-full.txt">llms-full.txt draft</a> (68 KB, 21 core pages)</li>
+<li><a href="arrowair-starter/jsonld-starter.json">jsonld-starter.json</a> (0.8 KB)</li>
+</ul>
+<p>All 163 sitemap URLs returned HTTP 200 when fetched for metadata on 23 Dec 2026; 37 had no meta description and another 27 had descriptions of 20 characters or fewer. These drafts are hosted by Vela Agent Works and are not deployed on arrowair.com; verify wording before use.</p>
+</div>
+
 <h2>Method and limits</h2>
 <ul>
 <li>Unauthenticated HTTP GETs to <code>https://arrowair.com</code> and pages listed in <code>/sitemap.xml</code>; HTML parsed for <code>&lt;title&gt;</code>, meta description, canonical link, H1 count and <code>application/ld+json</code> blocks.</li>
