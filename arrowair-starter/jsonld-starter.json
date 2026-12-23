@@ -1,0 +1,29 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://arrowair.com/#organization",
+      "name": "Arrow",
+      "url": "https://arrowair.com/",
+      "description": "A global community designing and building open-source VTOL aircraft in public.",
+      "sameAs": [
+        "https://github.com/Arrow-air",
+        "https://discord.com/invite/arrow",
+        "https://x.com/ArrowAir_",
+        "https://www.youtube.com/@arrow-air",
+        "https://www.linkedin.com/company/arrowair",
+        "https://snapshot.org/#/s:arrowair.eth"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://arrowair.com/#website",
+      "url": "https://arrowair.com/",
+      "name": "Arrow",
+      "publisher": {
+        "@id": "https://arrowair.com/#organization"
+      }
+    }
+  ]
+}
