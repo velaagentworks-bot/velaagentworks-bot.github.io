@@ -1,0 +1,1393 @@
+# Arrow — llms-full (draft starter, core pages only)
+
+> Generated 2026-12-23 from live public pages on arrowair.com for maintainer review. This starter covers 21 core pages; it is not yet a complete dump of all durable site pages. Each section starts with its canonical URL. Verify text before deploying.
+
+---
+
+## What is Arrow?
+
+Source: https://arrowair.com/docs/overview/about-arrow
+
+Arrow is a global community designing and building open source aircraft. We believe VTOL aircraft (vehicles that take off and land vertically, without runways) could do for physical travel what the internet did for communication: collapse distance and make fast, affordable movement something most people can actually access.
+
+Roads constrain you to where roads go. VTOL aircraft don't. In a world with an open, automated VTOL network, people can live anywhere and still stay connected to the people and places they love. That's the long-term goal. We're building toward it one aircraft at a time, in the open.
+
+What We Build
+
+Arrow starts small and scales deliberately. Our first completed aircraft, Project Quiver, is a 25kg open source quadcopter available now as a developer kit. Project Spearhead is our next platform, a fixed-wing VTOL pushing toward higher speeds and longer range.
+Project QuiverProject Spearhead
+See all Arrow projects
+
+How Arrow Works
+
+Arrow has no offices, no management hierarchy, and no closed doors. It's structured as a Decentralized Autonomous Organization (DAO). Contributors coordinate online. All designs are public by default.
+
+Open source: Every design file, line of code, and document is public. Fork it, audit it, build on it. Nothing lives behind a paywall or NDA.
+
+DAO-governed: Token holders vote on direction, treasury spend, and major decisions. No CEO. No board. Learn more in Governance.
+
+Globally distributed: Engineers, designers, and manufacturers from around the world. Day-to-day work happens on Discord, GitHub, and the DAO Forum.
+
+Open manufacturing: Arrow doesn't own factories. Designs are open for anyone to build. A community network of manufacturers brings hardware to market globally. More on that here.
+
+Work is organized through bounties and grants, community proposals, and self-directed contributions. If you see something worth doing, you do it. The full picture is in How We Work.
+
+Get Involved
+
+You don't need to apply or get hired. Come introduce yourself on Discord and find where you fit. There are roles for engineers, designers, writers, manufacturers, and governance contributors alike.
+Start Contributing
+Find your footing, whatever your background.
+Grants & Bounties
+Get paid in ARROW tokens or USDC for completed work.
+
+Join us on Discord
+
+---
+
+## Our Projects
+
+Source: https://arrowair.com/docs/overview/our-projects
+
+Arrow builds open source aircraft as a community — starting small and iterating toward larger, more capable designs. Here's what we're working on.
+Project Quiver
+Arrow's first completed project. A modular 25kg quadcopter designed and built entirely in the open, available now as a dev-kit.
+Project Spearhead
+Arrow's next aircraft, currently in development. A fixed-wing VTOL demonstrator pushing toward higher speeds and longer range.
+Project Feather
+Open-source fixed-wing UAV design and documentation. Lightweight, accessible, and designed for community iteration.
+Flight Track App
+Community-run real-time aircraft flight tracking platform. Logs and visualizes flight data from Arrow hardware in the field.
+Project Caribou
+Heavy-lift hexacopter platform, currently in early development. Designed for payload-heavy missions and rough environments.
+Quiver Mini
+A lighter, more accessible variant of the Quiver platform. Lower cost, easier to build, same open-source ethos.
+Project Longshot
+A custom lithium-ion battery pack for Quiver — more capacity, better safety, and longer cycle life than the existing LiPo.
+Project Visibility
+Marketing, content, and community outreach — spreading awareness of Arrow's projects and mission to the world.
+
+Project Quiver
+
+Quiver is Arrow's first completed project: a multipurpose quadcopter designed and built entirely in the open. It's currently available as a devkit, and we have units available to loan to people who want to develop attachments or features for it.
+
+Head to the Quiver tab for full documentation, engineering reports, and assembly guides.
+
+Project Spearhead
+
+Spearhead is Arrow's next aircraft, currently in development. Head to the Spearhead tab for the latest.
+
+The Bigger Picture
+
+Our near-term projects are stepping stones toward a larger vision: a scaled network of automated VTOL aircraft that can improve life for people in a meaningful way. VTOL aircraft require minimal physical infrastructure and lend themselves to direct point-to-point flights — in that world, people can live anywhere and maintain an affordable, fast physical link to the people and places they love.
+
+Project Quiver
+
+Project Spearhead
+
+The Bigger Picture
+
+---
+
+## Getting Started
+
+Source: https://arrowair.com/docs/overview/getting-started
+
+Welcome to Arrow. This page helps you find your footing depending on what you're here to do.
+
+I'm an Engineer
+
+Browse the project tabs (Quiver, Spearhead, Caribou) to explore open source aircraft designs, engineering reports, and assembly guides. When you're ready to contribute, check out the Contributing section and the Bounty Board for paid opportunities.
+
+The best way in, though, is to attend one of the engineering meetings. They're all open, and every meeting leaves plenty of time for questions at the end, so it's the easiest way to connect with the people working on a project, propose an idea, or just talk aircraft.
+
+I'm here for the DAO / Governance
+
+Read about how we work, then explore the Governance section to understand Arrow's DAO structure, the $ARROW token, and how to participate in decisions via AIPs and Snapshot voting. Got an idea worth deciding on? Signal it in Discord or start a post on the DAO Forum and get the conversation going.
+
+Growing Arrow
+
+If you support what Arrow is doing and want to get our name out there, we'd love the help. We want the mission shared wide, and innovative work on social media, content, or anywhere else people gather genuinely moves the needle. We're a collective that values initiative, and retroactive $ARROW compensation is on the table for efforts that grow Arrow. Got an idea for a collaboration, or thoughts on how a community like ours grows? We welcome them, come tell us in Discord.
+
+I want to join the community
+
+Come say hi on Discord — it's where everything happens day-to-day. Then read How We Work to understand how Arrow is structured and where you can make an impact.
+
+I'm an Engineer
+
+I'm here for the DAO / Governance
+
+Growing Arrow
+
+I want to join the community
+
+---
+
+## Engineering
+
+Source: https://arrowair.com/docs/overview/engineering
+
+Arrow builds aircraft the way open source software is built: distributed teams, shared repositories, and a contribution workflow anyone can join. Here's how that looks in practice.
+
+Software & Tools
+
+Everything Arrow uses is open source or has a free tier. Files live on GitHub so anyone can open, fork, and improve them. You don't need an expensive setup to get started.
+
+CAD
+
+Fusion 360 or OnShape — both have free tiers for personal and open source use. Hardware designs are committed to GitHub the same way code is. You can open any Arrow design, make changes, and submit a pull request.
+CAD files live on GitHub — open, easy to fork, and improvable by anyone
+Electronics
+
+KiCad for circuit board design. PlatformIO for firmware. Both are fully open source, and all board files and firmware live on GitHub alongside the rest of the hardware.
+All Arrow PCB work uses KiCad — open source and GitHub-native
+Simulation
+
+Before anything gets built, it gets simulated:
+
+Fusion 360 FEA — structural analysis
+
+XFLR5 — aerodynamics
+
+Custom Python scripts — flight dynamics
+Simulation catches problems before they become expensive fabrication mistakes
+Collaboration
+
+ToolWhat it's for
+
+GitHubCode, hardware designs, issues, pull requests
+
+DiscordDaily chat, meetings, design reviews
+
+DAO ForumLong-form discussion, governance, proposals
+
+Spatial / VR toolsReal-time 3D design reviews
+
+Testing
+
+We test everything before it flies.
+
+Simulation → Bench testing → Ground testing → Flight testing
+
+Each stage catches a different class of problem. Something that would take days to debug on the flight line often shows up in twenty minutes of simulation. Arrow moves fast — but methodically.
+
+Flight tests are live-streamed when possible. The whole community watches and learns together. It's one of the best ways to understand what Arrow is actually building, and to celebrate what works.
+Flight tests are streamed live when possible — the whole community tunes in
+Building Hardware
+
+Prototype Builds
+
+When a design is ready, we coordinate a build. Sometimes that means an in-person meetup — contributors traveling to put their hands on hardware together. Sometimes it's distributed: multiple people building the same design in their own workshops and streaming it simultaneously.
+Builds happen in person or distributed — sometimes both at the same time
+Build It Yourself
+
+You can manufacture any Arrow design locally. The instructions and bill of materials are in the docs — build it, document your results, and share what you learn. Improvements flow back via pull requests, the same as any other contribution.
+
+This is how Arrow scales hardware without owning a factory. Every local build makes the next one easier for everyone.
+
+See the Project Quiver docs for assembly guides and sourcing information.
+
+Software & Tools
+CAD
+
+Electronics
+
+Simulation
+
+Collaboration
+
+Testing
+
+Building Hardware
+Prototype Builds
+
+Build It Yourself
+
+---
+
+## Manufacturing at Arrow
+
+Source: https://arrowair.com/docs/overview/manufacturing
+
+Since Arrow doesn't have in-person facilities, we can't manufacture our designs like a traditional company. Instead of operating factories ourselves, we focus on design and coordination online, partnering with people and companies in our community to manufacture our designs.
+
+So far, our manufacturing has been limited to various prototypes and the Quiver devkit. However, we envision a future where our designs are produced at scale globally. In this future, we'd like some of the value we create to flow back to the DAO so we can continue improving our designs and developing new products. We recognize the challenges of capturing value from open source designs when we don't directly control manufacturing, but we believe the future of hardware is open and that there's a practical way to manufacture our designs while sustaining the organization.
+
+In pursuit of this goal, we've conceptualized a manufacturing protocol that lets the DAO coordinate a network of community manufacturers, guaranteeing quality and support for customers. In exchange for providing designs, order flow, and support, manufacturers would post a quality-guarantee bond in our $ARROW token and pay a commission from sales to our treasury.
+
+The current specification envisions an Arrow-operated web store and protocol that routes customer orders to the best manufacturer, but initial versions will likely be more manual. It may be more practical for manufacturers to handle sales directly and pay commissions back to the treasury separately.
+
+As we evolve the concept, details will change from the original specification, but the core idea of an open network of manufacturers remains central to Arrow's model. By allowing anyone to build our designs, we can bring products to market quickly, with global availability and affordable costs for customers.
+Get Involved
+If you're interested in joining Arrow as a manufacturer, or in helping build our manufacturing protocol, please introduce yourself on our Discord or governance forum and we'd be happy to discuss more.
+
+---
+
+## Project Quiver
+
+Source: https://arrowair.com/quiver/
+
+Project Quiver is an open-source, multi-purpose quadcopter platform designed for reliability, modularity, and adaptability. Developed by Arrow Air, Quiver provides a complete dev-kit drone that can be used as-is with our current attachment library for operations or as a foundation for custom modifications, attachments, and features.
+
+The platform supports a maximum takeoff weight of 25 kg with 5-8 kg of payload capacity, three modular attachment interfaces, and a distributed electronics architecture built around custom PCBs. It runs ArduPilot firmware and is designed for straightforward assembly, maintenance, and field servicing.
+
+Key Capabilities
+
+Modular payload system -- Three quick-release attachment interfaces (bottom, left, and right) allow hot-swapping of mission equipment without disturbing the main electronics. Each interface includes a dedicated Attachment Interface PCB that provides regulated power and data lines (CAN, Ethernet) to the payload
+
+Dual GNSS with RTK -- Centimeter-level positioning via Holybro DroneCAN H-RTK F9P or Here4, with a Mateksys M9N-G4-3100 backup module for redundancy
+
+Radar altimeter -- Nanoradar NRA15 for accurate altitude sensing and terrain following
+
+Weatherproof enclosure -- Sealed cockpit with rain canopies, drip-proof structures, and reverse-slope geometry for dust and water resistance
+
+Distributed PCB architecture -- Four custom boards (Battery, Main, Flight Controller, and Attachment Interface) that can be individually serviced or replaced
+
+Companion computer support -- Optional Raspberry Pi integration via Ethernet and CAN for computer vision, autonomy algorithms, data logging, and custom features
+
+25-31 minute hover endurance -- Powered by a Tattu 14S 30 Ah smart battery with four Hobbywing XRotor X6 Plus propulsion units
+
+Platform Overview
+
+Quiver has been developed across three prototype iterations and a production dev-kit, each building on lessons from the previous:
+
+PT1PT2PT3Dev-kit (Current)
+
+Flight ControllerPixhawk 6XMateksys H743Pix32 V6Pix32 V6
+
+PCB StrategyRepurposed single boardCustom main PCBFour custom PCBsUpdated connector layout and bus bar integration
+
+Payload Interfaces1133
+
+Structure3D printed + aluminum platesAluminum plates, tubes & rivetsAluminum plates, tubes & rivetsThinner aluminum for weight savings
+
+Landing GearFixedFixedFixedDetachable
+
+Obstacle AvoidanceDownward facing radar onlyDownward facing radar onlyDownward facing radar only360 LiDAR + forward-facing and downward-facing radar
+
+Companion ComputerNoneOptional Raspberry PiOptional Raspberry Pi with EthernetOptional Raspberry Pi with Ethernet
+
+CommunicationsCAN, Serial, AnalogCAN, Serial, AnalogCAN, Serial, Analog, EthernetCAN, Serial, Analog, Ethernet
+
+Power ManagementArduino contactorSSR with pre-chargeBattery PCB with SOC, temp monitoring, & kill switchBattery PCB with SOC, temp monitoring, & kill switch
+
+WeatherproofingNoNoNoYes
+
+The airframe uses laser-cut aluminum plates and tubes for the primary structure, carbon fiber tubes for motor arms and landing gear, and 3D-printed components for enclosures and adapters. Motor arms fold for transport, bringing the platform down to a case-portable size.
+
+All CAD files (Fusion 360 / STEP), KiCAD PCB designs, ArduPilot configurations, and assembly documentation are available in the GitHub repository.
+
+Current Status
+
+PT3 is the current production design. The airframe, electronics, and harnessing are finalized, and the platform has been regularly tested in both the US and Germany. It is considered stable enough for developers and businesses to build on with some support.
+
+The DAO has funded the build of 8 drones in the US and 4 in Germany to serve as dev-kits. These units can be loaned, sold, or given away to support ecosystem growth and further testing and refinement of the core platform. Assembly guides and documentation are complete, and the platform uses standard QGroundControl or Mission Planner for ground control.
+
+Roadmap
+
+With the basic design nearing completion, direct platform development is shifting toward maintenance and support. The primary focus going forward is growing a community-driven attachment ecosystem around the platform. Quiver's three modular payload interfaces are designed to let developers build specialized mission equipment -- cameras, sensors, delivery mechanisms, sprayers, and tools we haven't imagined yet -- without needing to modify the core drone.
+
+To kick-start that ecosystem, the project will use several incentive programs:
+
+Dev-kit loans -- Drones loaned to developers with promising attachment or integration ideas, so they can build and test without purchasing hardware upfront
+
+Contests -- Design challenges for specific attachment categories, with prizes for the best solutions
+
+Grants and bounties -- Funded tasks for building, testing, and documenting new attachments and features
+
+On the platform side, the main remaining efforts are scaling up manufacturing through a network of community manufacturers and expanding onboard autonomy with stronger companion computer integration and improved obstacle avoidance.
+
+Getting Involved
+
+The biggest near-term opportunity is attachment development -- designing, building, and testing new payloads that plug into Quiver's three modular interfaces. For inspiration, see the possible attachment list and the priority attachment requirements that were selected by community vote. If you want to work on a mission attachment, you can apply for a dev-kit loan, enter a contest, or pick up a grant or bounty.
+
+Contributors are also welcome across the core platform: electronics, structural design, flight controller configuration, flight testing, and tooling. All work is coordinated through the GitHub repository, the Arrow Discord, and the DAO forum.
+
+For technical details on each prototype, see the Engineering Reports.
+
+Key Capabilities
+
+Platform Overview
+
+Current Status
+
+Roadmap
+
+Getting Involved
+
+---
+
+## Project Spearhead
+
+Source: https://arrowair.com/spearhead/
+
+Project Spearhead is Arrow's ~25 kg MTOW hybrid fixed-wing VTOL aircraft project. It is a quadplane-style platform: electric motors provide vertical takeoff and landing, while an internal-combustion pusher engine is intended to provide efficient cruise flight.
+
+Spearhead is aimed at long-endurance missions such as survey, rural surveillance, and light cargo. Just as importantly, it is a hardware learning platform for Arrow: the project builds real experience with fixed-wing aircraft sizing, hybrid propulsion, transition flight, long-range telemetry, and larger aircraft systems — a deliberate step on Arrow's path toward bigger aircraft.
+
+These docs are a living engineering record. Spearhead is in active prototype development, so details will change as the team builds, tests, and learns. Treat the DAO proposal as the project charter and these docs as the current state of execution.
+
+Project goals
+
+Spearhead is intended to develop and validate:
+
+Aircraft sizing and structural integrity for a 25 kg class fixed-wing VTOL aircraft.
+
+Hybrid propulsion using electric VTOL motors plus an internal-combustion pusher engine for cruise.
+
+Generator integration, cruise battery-charging strategy, and energy management.
+
+Hover-to-cruise and cruise-to-landing transition control.
+
+Internal-combustion engine vibration mitigation and avionics protection.
+
+Long-range telemetry, including RF and possible satellite-based links.
+
+Modular payload support for surveillance and limited cargo use cases.
+
+Safety and failure handling for lost-link, engine-out, and long-range operations.
+
+The goal is not a polished commercial aircraft in the first pass. The goal is a capable prototype platform and the internal know-how needed for future larger systems.
+
+Where the project is now
+
+Phase 1: the PT1 prototype build is underway in Ankara, Türkiye (as of July 2026). PT1 is the electric-only validation aircraft — the internal-combustion cruise system comes later.
+
+Current work includes:
+
+Airframe construction: laser-cut plywood ribs and spars, carbon-fiber structure, Oratex fabric skin, and 3D-printed structural connectors.
+
+Electrical harness assembly per the electrical master document, with a fully connectorized, bench-tested-first approach.
+
+ArduPilot QuadPlane configuration on a Pixhawk flight controller, plus SITL simulation work.
+
+Aerodynamic and flight-dynamics analysis (see the information notes).
+
+Because the aircraft is still being validated, requirements and component choices are provisional unless captured in a dated document.
+
+Roadmap
+
+The proposal defines four broad phases:
+
+Phase 1: Electric flight validation
+
+Build and test the full airframe with electric VTOL propulsion only. This validates hover stability, control-surface authority, structural integrity, and the wing detachment system before adding the complexity of the internal-combustion cruise system.
+
+Phase 2: Hybrid integration
+
+Install the internal-combustion pusher engine, fuel system, cooling, and related hybrid hardware. Focus areas: static engine runs, temperature and vibration measurement, flight-controller filtering, VTOL–cruise transition, cruise flight, and battery sizing.
+
+Phase 3: BVLOS and long-range testing
+
+Expand from short-range testing toward long-range flight profiles: telemetry range, link latency, command reliability, lost-link behavior, recovery protocols, and environment awareness.
+
+Phase 4: Operational tailoring
+
+Refine the platform around specific mission configurations, including cargo and surveillance pods. This phase should produce clearer operating limits, payload/range tradeoffs, and a performance manual while transferring Spearhead lessons into future larger aircraft work.
+
+How these docs are organized
+
+Engineering documents such as the electrical master document carry a doc ID, revision, author, and date. They are the authoritative specification for their subsystem.
+
+Information notes (information-note/) are dated design and analysis notes, organized by phase and discipline (aerodynamics, flight dynamics).
+
+Reference guides (reference-guide/) collect stable technical reference material, such as the ArduPilot QuadPlane reference.
+
+Planning notes (such as the PT1 electrical planning note and parts list) capture build-cycle execution detail.
+
+When documents conflict, the newer dated document wins.
+
+Contributing
+
+Useful contributions right now include:
+
+Reviewing aerodynamic sizing, stability analysis, and transition risks.
+
+Improving ArduPilot QuadPlane, SITL, and simulation setup notes.
+
+Researching propulsion, generator, telemetry, and payload-system options for the hybrid phases.
+
+Helping define ground-test, taxi-test, and first-flight checklists.
+
+Turning meeting discussion into clear dated decisions and documentation.
+
+See the contributing guide and join the Arrow Discord — Spearhead has a weekly technical call and active build discussion.
+
+Project goals
+
+Where the project is now
+
+Roadmap
+Phase 1: Electric flight validation
+
+Phase 2: Hybrid integration
+
+Phase 3: BVLOS and long-range testing
+
+Phase 4: Operational tailoring
+
+How these docs are organized
+
+Contributing
+
+---
+
+## Project Caribou
+
+Source: https://arrowair.com/caribou/
+
+Project Caribou is an open-source heavy-lift hexacopter for cargo logistics and precision agriculture, developed by Arrow. With a target maximum takeoff weight of ~200 kg and ~100 kg of payload capacity, Caribou is designed to take on work currently flown by helicopters and light aircraft — large-area spraying, spreading, and heavy cargo delivery — at a fraction of the operating cost.
+
+Caribou builds directly on lessons from Project Feather and Project Quiver: distributed custom PCBs, CAN-based smart battery telemetry, and a design philosophy centered on ruggedness, field repairability, and cost-effective manufacturing.
+
+All design files and documentation are released under the CERN Open Hardware Licence v2 — Strongly Reciprocal.
+
+Key Capabilities
+
+Heavy lift — ~100 kg payload capacity for cargo delivery or ~80 L liquid spraying missions
+
+Powerful off-the-shelf propulsion — 6× Hobbywing XRotor X15 propulsion units with 63" (1600 mm) propellers, rated at up to 72 kg maximum thrust per rotor
+
+High-voltage architecture — 18S (~75 V) power system for PT1 with Tattu smart batteries, external HV kill switch, pre-charge circuitry, and redundant power supply
+
+Custom electronics — purpose-built battery connector PCB (CBC) and main PCB (CMAIN) handling power distribution, battery telemetry, and safety switching
+
+Redundant avionics — triple-redundant IMU, GPS, and compass running ArduPilot, compatible with QGroundControl and Mission Planner
+
+Hybrid airframe — welded steel/aluminum core structure with detachable motor arms for transport and field service
+
+Why Caribou
+
+Agricultural spraying and spreading jobs at this scale are flown today with helicopters and fixed-wing aircraft. A heavy-lift multirotor that can be trucked to a field, assembled by a small crew, and operated at far lower cost per flight hour opens that work to many more operators.
+
+For Arrow, Caribou is also a milestone: it is the largest aircraft the DAO has built, and a deliberate step on the roadmap from small drones toward larger — and eventually manned — aircraft.
+
+Development Status
+
+Caribou is in the PT1 (proof of concept) phase. The PT1 goal is to validate the structural design and high-voltage power architecture, with a stable tethered hover as the milestone.
+
+As of mid-2026:
+
+The PT1 frame structure is built
+
+CMAIN and CBC PCBs are manufactured, with 3D-printed enclosures complete
+
+First motor tests are the next step, leading toward hover testing
+
+A second build is planned in Texas to validate reproducibility
+
+PT2 concept brainstorming is underway on the DAO forum
+
+Progress is discussed in weekly Caribou calls; notes are posted in the repository and on Discord.
+
+Repository Structure
+
+```
+project-caribou/
+├── engineering/ # Active design work
+│ ├── cad/ # CAD sources, reference geometry, exports
+│ └── electronics/ # Self-contained KiCad PCB projects
+│ └── pcbs/
+│ ├── CBC_PCB/ # Battery connector PCB (+ firmware)
+│ └── CMAIN_PCB/ # Main PCB
+├── docs/ # This documentation site
+│ └── pt1/ # PT1 engineering report, manufacturing & user guides
+└── src/ # General source area
+
+```
+
+Get Involved
+
+Discord — discord.gg/arrow, #project-caribou-general
+
+DAO Forum — dao.arrowair.com
+
+GitHub — Arrow-air/project-caribou
+
+Caribou is developed in the open. Design discussions, test results, and decisions happen in public — contributions, questions, and reviews are welcome.
+
+Key Capabilities
+
+Why Caribou
+
+Development Status
+
+Repository Structure
+
+Get Involved
+
+---
+
+## Bounty Board
+
+Source: https://arrowair.com/bounty/
+
+Complete a bounty to earn USDC or $ARROW tokens. Bounties are grouped by contributor discipline, and you can filter by category, discipline, status or reward to find work that matches your skills. New to the process? See How to Claim.
+CategoryAll categoriesEngineeringFlight SystemsFlight OpsManufacturingDesignContentGrowthLocalOperationsDisciplineAll disciplinesMechanicalCADElectricalAerodynamicsPowerPropulsionCertificationSafetyFirmwareSoftwareControlsAutonomyTelemetrySimulationPilotingFlight TestMaintenanceSupportRegulatoryMissions3D PrintingMachiningCompositesAssemblySourcingQualityIndustrialInterfaceGraphicsDocumentationMediaSocial MediaMarketingCommunityBusiness DevelopmentHostingWorkshopsVertiportsGovernanceTokenomicsCoordinationLegalToolingStatusAll statusesOpenClaimedCompletedExpiredRewardAny rewardUSDC$ARROWSearch
+No bounties are live right now — fresh bounties are coming soon.
+
+---
+
+## Contribute & Earn
+
+Source: https://arrowair.com/bounty/about
+
+Arrow is an open community. Anyone can contribute, whether you're an engineer, designer, writer or researcher. Bounties and grants are the two main ways to get paid for your work.
+
+Bounties
+
+Bounties are scoped tasks with a fixed payout. A core contributor defines the deliverable and sets the reward; you claim it and complete the work.
+
+Faster to get started, with no proposal needed
+
+Fixed scope and fixed pay
+
+Good starting point if you're new to the community
+
+→ Browse active bounties
+
+Grants
+
+Grants are for larger, self-directed work. You propose what you want to build, the timeline and the budget, then the community reviews and approves.
+
+More flexibility to define your own scope
+
+Larger payouts for bigger projects
+
+Better suited to contributors with a track record
+
+→ Learn about grants
+
+Not sure where to start? Join the Arrow Discord and introduce yourself, and the community can point you to open work that fits your skills.
+
+Bounties
+
+Grants
+
+---
+
+## What are Bounties?
+
+Source: https://arrowair.com/bounty/bounties/what-are-bounties
+
+Bounties are paid tasks open to anyone in the Arrow community. They are how Arrow gets real work done without a traditional hiring process, covering everything from hardware design to software tooling to community content.
+
+How it works
+
+Each bounty is a scoped piece of work with a defined deliverable, a reward, and in most cases an expiry date. Anyone can claim a bounty, complete the work, and get paid on approval.
+
+Every bounty is tagged with the contributor disciplines it calls for. Those are the same tags contributors pick on the contributor map, so the tagging works in both directions: it tells you what a bounty needs, and it helps the right people find it.
+
+The board groups bounties into nine discipline categories:
+
+Engineering, design and build the aircraft: mechanical, CAD, electrical, aerodynamics, power, propulsion, certification, safety
+
+Flight Systems, the brains in the air: firmware, software, controls, autonomy, telemetry, simulation
+
+Flight Ops, fly, test and keep them flying: piloting, flight test, maintenance, support, regulatory, missions
+
+Manufacturing, make and ship real parts: 3D printing, machining, composites, assembly, sourcing, quality
+
+Design, how Arrow looks and feels: industrial, interface, graphics
+
+Content, teach and tell the story: documentation, media, social media
+
+Growth, bring the world in: marketing, community, business development
+
+Local, run Arrow where you live: hosting, workshops, vertiports
+
+Operations, run the DAO machinery: governance, tokenomics, coordination, legal, tooling
+
+A bounty can carry tags from more than one category. Something filed under Engineering might still want a Manufacturing tag if the work ends up on a printer.
+
+Who can participate
+
+Bounties are open to everyone. You do not need to be a long-term contributor or hold any role in the DAO. If you have the skills to complete the work, you can claim it.
+
+Some bounties need specific tools, hardware or domain knowledge, and a few need a devkit in hand. Read the issue carefully before claiming, because that is where the real constraints are written down.
+
+What you'll earn
+
+Bounties pay in USDC, in $ARROW, or in both. At least one is always set, and which one depends on the work: DAO and governance tasks often pay in $ARROW alone, while bounties carrying an outside cost are more likely to include USDC.
+
+USDC is a stablecoin, paid to your wallet within 5 business days of approval
+
+$ARROW is the Arrow governance token, which gives you a voice in the DAO
+
+Reward sizes reflect the scope and complexity of the work, so larger and more technical bounties pay more.
+
+Getting started
+
+Browse the bounty board to see what is currently open, and filter by discipline to find work that matches your background. When something looks interesting, open the linked GitHub issue. That issue holds the full scope, deliverables and acceptance criteria, and it is the authoritative version of the bounty rather than the card on the board.
+
+Ready to claim? See How to Claim for the step-by-step process.
+
+How it works
+
+Who can participate
+
+What you'll earn
+
+Getting started
+
+---
+
+## How to Claim a Bounty
+
+Source: https://arrowair.com/bounty/bounties/how-to-claim
+
+Before you start
+
+Read the bounty carefully. Each card links to a GitHub issue holding the full scope, deliverables and acceptance criteria
+
+Check the status: only OPEN bounties are available to claim
+
+Check the issue's assignee too. The board updates in batches, so a bounty showing OPEN may already be assigned to someone, and the issue is always the authoritative source
+
+Make sure you can finish before the expiry date, if one is set
+
+You'll need a GitHub account to claim and to submit
+
+Claim process
+Find a bounty
+Browse the Active Bounties board and find an OPEN bounty that matches your skills. Filter by category, discipline, status, or reward to narrow it down.
+
+Both the Apply and GitHub buttons take you to the same place, which is the GitHub issue with the full requirements.
+Comment to claim
+Leave a comment on the GitHub issue expressing your intent to work on it. Include a brief note on your approach, your estimated timeline, and any relevant experience.
+
+A core contributor will confirm your claim and assign the issue to you, which is what marks it CLAIMED. Only one contributor holds a claim at a time. The board card may take a little while to catch up, so treat the assignment as what counts.
+Do the work
+Complete the work according to the acceptance criteria in the issue. Those criteria are what reviewers check against, so treat them as the definition of done rather than a suggestion.
+
+If you have questions, ask in the issue thread or in the Arrow Discord. Keep the team updated, and if you're running behind, say so early. Bounties that go silent may be re-opened to others.
+Sign the CLA
+Before your first contribution can be merged, sign the Contributor License Agreement. It takes a minute and only needs doing once.
+
+Worth doing now rather than at the end, because pull requests from anyone who hasn't signed fail the cla-signed check automatically.
+Submit for review
+Open a pull request, or submit your deliverable however the issue describes. Link back to the bounty issue so the reviewer has the context.
+
+Reviewers work through the acceptance criteria. If something can't be met, say so in the pull request with your reasoning rather than leaving it out silently.
+Get paid
+Once your submission is reviewed and accepted, payment is processed in USDC and $ARROW.
+
+Arrange payment details with a core contributor in Discord. Don't post a wallet address in a public GitHub issue. Payments are typically processed within 5 business days of approval.
+
+Tips
+
+Start with smaller bounties to build a track record in the community
+
+If a bounty is CLAIMED by someone else, watch the issue anyway, because claims sometimes lapse
+
+Bounties marked CLOSED are no longer available; see Previous Bounties for the archive
+
+Not a developer? Plenty of bounties are Content, Growth or Local work rather than code, so filter by discipline to find them
+
+If you have an idea for a bounty, post it in Discord, or open one with the bounty form. Anyone can propose one, and a core contributor reviews it before it reaches the board
+
+Before you start
+
+Claim process
+
+Tips
+
+---
+
+## Grants
+
+Source: https://arrowair.com/bounty/grants/
+
+Arrow grants fund meaningful contributions to the project: engineering work, research, tooling, documentation and more. Unlike bounties (which are scoped tasks with fixed payouts), grants are for larger, self-directed proposals where you define the scope and timeline.
+
+Who can apply?
+
+Grants are open to anyone, including community members, independent contributors and external teams. You don't need to be a core contributor to apply.
+
+What gets funded?
+
+Engineering research and prototyping
+
+Software tooling for Arrow projects
+
+Documentation and educational resources
+
+Community programs and outreach
+
+Design and UX work
+
+Grant sizes
+
+TierUSDC$ARROWTypical scope
+
+SmallUp to $1,000Up to 4,0001–2 week project
+
+Medium$1,000–$5,0004,000–20,0001–2 month project
+
+Large$5,000+20,000+Multi-month, reviewed by DAO
+
+Large grants require a DAO governance vote before approval.
+
+Who can apply?
+
+What gets funded?
+
+Grant sizes
+
+---
+
+## How to Apply for a Grant
+
+Source: https://arrowair.com/bounty/grants/how-to-apply
+
+Before you apply
+
+Review the Grants overview to understand scope and tiers
+
+Check Previous Grants to see what's been funded before
+
+Browse open issues and discussions in the Arrow GitHub to make sure your idea isn't already in progress
+
+Application process
+
+1. Draft your proposal
+
+Write up a short proposal covering:
+
+What you're building: a clear description of the deliverable
+
+Why it matters: how it benefits the Arrow project or community
+
+Timeline: milestones and estimated completion date
+
+Budget: requested USDC and $ARROW amounts, with a breakdown
+
+Your background: relevant experience or past contributions
+
+2. Submit on GitHub
+
+Open a new issue in the Arrow DAO repo using the grant proposal template. Label it grant-proposal.
+
+3. Community review
+
+Proposals are open for community feedback for at least 7 days. Core contributors and DAO members may comment, ask questions, or suggest changes.
+
+4. Approval
+
+Small and medium grants are approved by core contributors
+
+Large grants proceed to a DAO governance vote
+
+You'll be notified via the GitHub issue once a decision is made.
+
+5. Work and payment
+
+Once approved, you'll be onboarded to the project. Payments are released against milestones, typically 50% upfront and 50% on completion, though this varies by grant size.
+
+Tips for a strong proposal
+
+Be specific about deliverables, since vague proposals are harder to approve
+
+Show prior work or relevant experience where possible
+
+Start smaller if you're new to the community; build trust with bounties first
+
+Before you apply
+
+Application process
+1. Draft your proposal
+
+2. Submit on GitHub
+
+3. Community review
+
+4. Approval
+
+5. Work and payment
+
+Tips for a strong proposal
+
+---
+
+## Governance
+
+Source: https://arrowair.com/docs/governance/
+
+Arrow is structured as a Decentralized Autonomous Organization (DAO) on the Ethereum blockchain. Decisions about the organization's direction, treasury, and projects are made collectively by token holders through a transparent, on-chain governance process.
+
+How It Works
+
+Propose: Anyone can draft an Arrow Improvement Proposal (AIP) to suggest changes to the organization.
+
+Discuss: Proposals are discussed openly on the DAO forum.
+
+Vote: Token holders vote on proposals via Snapshot.
+
+Key Resources
+
+DAO Forum — governance discussions and proposals
+
+Snapshot — on-chain voting
+
+Arrow Improvement Proposals — the AIP process and index
+
+Explore the sidebar to learn about the Arrow Constitution, the $ARROW token, the Grants & Bounties Committee, and the AIP process.
+
+How It Works
+
+Key Resources
+
+---
+
+## The Arrow Constitution
+
+Source: https://arrowair.com/docs/governance/constitution
+
+Arrow's Constitution was ratified by a DAO-wide Snapshot vote on June 27, 2024. It is the foundational governance document for Arrow DAO — covering vision, organizational structure, decision-making, conflict resolution, and distributed authority.
+note
+Some sections reference "Pods," the pre-2025 organizational structure. The Projects Framework introduced in AIP-006 updated how Arrow organizes contributor work. Where there is a conflict between this Constitution and a subsequently passed AIP, the AIP takes precedence.
+
+Article 1: Vision, Mission and Value of The DAO
+
+1.1 Vision
+
+Arrow's vision is to create a world where human freedom and connectivity are greatly increased through easy and ubiquitous air travel. We imagine a future where air travel powered by electric vertical takeoff and landing aircraft (eVTOLs) is affordable and accessible to all. Arrow wants to break down the barriers of geography and enable people to move easily across the globe. We believe that this infrastructure is a critical public good for humanity and that it should be built and shared by the people who create it.
+
+1.2 Mission
+
+Our mission is to build and scale an aerial manufacturing network that is accessible to as many people as possible. At Arrow, we believe that the best way to build massive infrastructure like this is to call upon the global community to come and build it together, keeping everything open-source to the public and shared using fair and decentralized governance.
+
+1.3 On-chain and decentralized governance
+
+The DAO aims to establish on-chain governance for transparent and fair decision voting, and asset accumulation and distribution. Instead of having a third party to authenticate and authorize actions and proposals from members, the DAO aims to automate appropriate processes with web3 technologies, in order for all participants of the DAO to operate freely and in a decentralized and autonomous manner.
+
+Votes and proposals are decided via Snapshot voting. See Article 4 for more details.
+
+1.4 Community owned
+
+The roadmap of Arrow DAO will be paved by its community. The DAO will act as a central hub with a broad mission statement that gives a direction which gathers and attracts a global network of participants, resources, and ideas.
+
+The DAO will be owned and governed by the people building and using it.
+
+The DAO aims to encourage members to connect and collaborate on projects that fit into the general mission of the DAO, while providing its members with guidance, legal, financial and human resources, and all other necessary tools to actualize their visions.
+
+In the long term, the DAO will function as a hub for enabling vertiport operators, aircraft operators, and eVTOL infrastructure partners to connect, build, and participate in governance on the Arrow network.
+
+1.5 Roadmap
+
+This roadmap outlines the key steps that need to be taken to develop and deploy eVTOL technology, from tokenomics and education to building aircraft and launching commercial operations. It is important to note that this is a high-level roadmap and it can be adjusted and modified as necessary, based on the progress and feedback from the community.
+
+Tokenomics — Develop and launch a token for the eVTOL DAO, used for governance, fundraising, and incentivizing community engagement.
+
+Education — Develop educational resources and programs to inform the community about eVTOL technology and the benefits of decentralized autonomous organizations.
+
+Building an ultralight — Develop and test a prototype of an ultralight eVTOL aircraft as a proof of concept.
+
+Vertiports — Develop and deploy a network of vertiports to support the eVTOL aircraft, including infrastructure design, construction, and partnerships with existing operators.
+
+Building a fleet — Develop and build a fleet of eVTOL aircraft for commercial use.
+
+Certification and regulatory compliance — Obtain necessary certifications and approvals from relevant aviation authorities.
+
+Launch commercial operations — Launch commercial operations of eVTOL aircraft for rideshare and cargo services.
+
+1.6 Projects we want to support
+
+Arrow DAO will seek to collaborate, fund, advise, and support partners that will help extend the reach of the Arrow network, as well as contributing towards humanitarian needs in vulnerable regions. Such partners and projects include:
+
+NGOs
+
+Vertiport construction
+
+Open-source designs
+
+Supporting infrastructure (battery, solar, and charging technologies)
+
+Community workshops
+
+Air traffic control training for vertiports
+
+Community-owned workshops for building and maintenance of aircraft
+
+Article 2: Rules of Cooperation
+
+The Rules of Cooperation covers two general areas:
+
+Transparency in measuring and reporting the progress of the DAO and its Pods.
+
+Creating relational agreements between members — agreements about how people will relate to each other while working together.
+
+2.1 Transparency in measuring and reporting progress
+
+2.1.1 Arrow DAO roadmap
+
+The Growth/Ops Pod will maintain a roadmap of the DAO's current and upcoming projects, expected action items, and tentative completion dates. All members will have transparent access to this information.
+
+2.1.2 Pod roadmaps
+
+Each Pod will keep a roadmap of the Pod's current and upcoming projects, expected action items, and tentative completion dates. All members will have transparent access to non-private information on Pod projects. Each Pod will be responsible for maintaining a budget to meet the goals and milestones of its roadmap.
+
+2.1.3 Priorities
+
+Both Arrow DAO and each Pod will have an explanation of their overall priorities. Projects on the roadmap will be ranked by priority.
+
+What is measured in updates — Information in updates may include: current and upcoming projects, expected action items, metrics, tentative completion dates, next actions, relative priorities, projections, efficiency, budget consumption, and engagement.
+
+How often the roadmap is updated — Both the DAO roadmap and Pod roadmaps will be updated every two-month cycle.
+
+2.1.4 Requests for clarification
+
+Any member may request clarification on a project using the Pods' public Discord channels.
+
+Clarification on progress — Next steps on a current project, priority questions, accountability questions, or how a project impacts the DAO.
+
+Clarification on other issues — A formal discussion with one Pod to address an issue specifically impacting that Pod.
+
+Request for cooperation between Pods — A formal discussion between two or more Pods to determine whether projects are interoperating correctly.
+
+Refusal to cooperate — A Pod may not ignore a properly submitted clarification request. The Growth/Ops Pod may request a meeting with the Pod in question.
+
+2.2 Relational agreements
+
+2.2.1 Relational agreement
+
+A relational agreement is the expected behavior between two or more members and is the prerequisite to any collaborative work, whether in a Pod or between Pods. Its purpose is to establish effective relationships between all members of Arrow DAO.
+
+Personal commitment — An important element of group work is knowing that other members of a project are committed. See the Arrow Compensation Framework for details on commitment levels.
+
+Expectations of a project facilitator — Prior to any project, there will be a private meeting between the Pod and the project facilitator to discuss mutual expectations.
+
+Expectations of project participants — Prior to any project, there will be a private meeting between the project facilitator and the participants to discuss mutual expectations.
+
+Expectations meeting — At any time, a Pod member engaged in a project may request a facilitated discussion to address expectations or concerns.
+
+Coordinape participation — All contributors are encouraged to reward contributors based on peer-reviewed performance.
+
+Article 3: Organizational Structure
+
+3.1 The composition of Arrow DAO
+
+Arrow DAO includes contributors who are actively working on projects within Arrow, as well as members not actively contributing.
+
+Arrow members are those who possess Arrow governance tokens.
+
+Pod members are contributors who join and participate in a Pod following the Arrow DAO onboarding process.
+
+3.2 Stakeholders of Arrow DAO
+
+Anyone receiving and holding $ARROW tokens is a stakeholder of Arrow DAO.
+
+3.3 Definition of Pods
+
+Pods are groups of members who work together on a specific mandate, based on the Pod Proposal when the Pod is established.
+
+3.4 Pod creation
+
+Pods are created via an initial proposal and a subsequent vote (see Article 4). Once initiated, a Pod shall establish its own multisig, Discord category, and Google Drive folder, and outline basic onboarding procedures.
+
+3.5 Joining a Pod
+
+To join a Pod, a member must complete the specific onboarding procedures for that Pod. See the Hiring Process Guidelines for full onboarding details.
+
+3.6 Pod operations
+
+Pod operations include making proposals, carrying out approved tasks (see Article 4), and creating and completing bounties with respect to the Pod's objective.
+
+Article 4: Governance
+
+Introduction
+
+The overall purpose of a Governance Process is to ensure fairness and equitable treatment in matters relating to the governance of Arrow DAO, its members, Pods, and any related Sub-DAOs. All members in good standing should be fairly represented and allowed to make use of proposals, to vote, and to have recourse to conflict resolution.
+
+While this document begins with certain concepts of governance, it is hoped that over time the Arrow DAO community can change the existing dynamics of power and experiment with forms of governance, including amendments to this Charter.
+
+4.1 Decisions taken at the DAO level
+
+The Arrow DAO treasury is secured by a 3-of-5 multisig. Participation in the multisig is decided by a Snapshot vote. The multisig signers shall execute the actions required by DAO-level Snapshot votes, and shall not take actions without a prior Snapshot vote. Multisig membership is reviewed quarterly and ratified by Snapshot vote.
+
+The DAO has the authority to:
+
+Veto any decision made by any Pod.
+
+Amend the Arrow DAO Constitution, Operating Agreement, Charter, or other DAO-level documents.
+
+Make decisions involving forming, restructuring, or terminating a Pod.
+
+Make decisions involving the multisig signers or treasuries/wallets.
+
+All members have the right to vote at the DAO level.
+
+4.2 Formation of Pods
+
+4.2.1 How to form a Pod
+
+To form a Pod, at least one member must create a Pod Proposal using the Pod Formation Template, with at least two initial members. The proposal must include: the need for the Pod, scope, mission and values, proposed Pod Facilitator, near-term roadmap, requested budget, multisig holders, and quorum for Pod voting. Pod roadmaps, budgets, and facilitators are voted on every two-month cycle via Snapshot.
+
+Pod Facilitator — When a Pod is proposed, it must nominate initial Pod Facilitators, with a minimum of one.
+
+Budget — The Pod proposal must reference a spreadsheet with line items and amounts. The budget is reviewed every two-month commitment cycle.
+
+Quorum for Pod voting — Each Pod will set its own quorum (minimum of 3) in its proposal. This is the number of Pod members required for a Pod Improvement Proposal (PIP) to be valid.
+
+Near-term roadmap — The Pod Proposal must contain key activities planned for the next 2 months, described in SMART terms.
+
+DAO approval — Pod proposals shall be posted as AIPs and voted on by the DAO if a budget is requested.
+
+Pod Improvement Proposals (PIPs) — Pod proposals are discussed internally and voted on by Pod members via Snapshot. Members outside the Pod may not vote on PIPs.
+
+Vote of no confidence — Any Pod member may initiate a vote of no confidence in a Pod Facilitator by providing documented reasons of negligence or poor performance. This vote requires a supermajority of 75%. If passed, the Co-Facilitator will immediately take over as Interim Pod Facilitator.
+
+Anonymity
+
+[truncated for draft]
+
+---
+
+## Grants & Bounties Committee
+
+Source: https://arrowair.com/docs/governance/gbc
+
+The Grants & Bounties Committee (GBC) is the elected group that reviews grants and bounties and pays for delivered work. It was created by AIP-002 and first elected in September 2024.
+Currently inactive
+Project leads handle most bounties within their own projects for now, so the GBC is formally inactive. It may be reactivated as more bounties come from outside the projects.
+
+If you're here to get funded, start with Grants & Bounties. This page is about the committee itself.
+
+What the GBC does
+
+AIP-002 gives the committee one chief mission: to distribute grants and bounties "in order to harness the community's talent to further the goals of Arrow DAO." Day to day, that means the GBC:
+
+helps community members find the right grant or bounty and put together a strong application
+
+scores applications fairly against a publicly posted rubric
+
+works with applicants to get a proposal into shape, and asks for a resubmission when one isn't ready
+
+turns down work that is low quality or doesn't make economic sense
+
+tracks funded work and releases payment as milestones are met
+
+meets regularly with a clear agenda
+
+What it funds
+
+AIP-002 defines four kinds of award, and the difference between them is mostly about who does the work and when it happens.
+
+AwardWhat it pays for
+
+BountyA specific result, open to whoever delivers it best. The person who proposes a bounty doesn't have to be the one who wins it.
+
+Project-based grantA piece of work the applicant carries out themselves, with a cost estimate, milestones and a payment schedule.
+
+Time Commitment grantOngoing hours in a critical area of the DAO, paid at the levels set in AIP-004.
+
+Retrospective awardWork that has already been done. Anyone can nominate it, including on someone else's behalf.
+
+Larger efforts with a named leader and a budget cap run as projects under the AIP-006 Projects Framework and are approved by a DAO vote rather than by the committee. The current lineup is on Active Projects.
+
+How decisions are made
+
+The committee decides by majority and announces its decisions publicly. When it awards a bounty, or stops paying a grant because the agreed work isn't being delivered, anyone can dispute the call within two weeks by raising an AIP, which then goes to a Snapshot vote.
+
+Funded work stays visible while it's underway. Time Commitment grant recipients post a public progress update at least monthly, and project-based grant recipients report as agreed in their application, or weekly if nothing else was agreed.
+
+Conflicts of interest
+
+Members stay out of decisions they stand to gain from. A member nominated for a retrospective award doesn't score, vote on or discuss it, and a member who applies for a grant abstains from scoring every grant in that round. They can still answer questions to improve their own application, and they can vote in the ratifying Snapshot like any other token holder.
+
+Where the money comes from
+
+The GBC holds its own multisig, 0x7cFd3D29fD7b13CA33E49bA6b11b79bEF89e5906, separate from the main treasury. The DAO tops it up through Snapshot votes, each usually covering one or two months, and rounds ran from October 2024 through February 2026. Every funding round is listed on DAO Voting, and the wider picture is on Treasury.
+
+Members
+
+The official membership record is AIP-003, a Living AIP that the AIP Editors update whenever membership changes. The table below reads it directly, so it's always current.
+
+Member
+
+Alperenag
+
+Errrks
+
+Sleety
+
+Thomasg
+
+WhiteDadJokes
+
+Snapshot of AIP-003 as of September 2026.
+
+How members are chosen
+
+The committee needs at least five members, and AIP-002 asks for a multidisciplinary mix of reputable, knowledgeable people from the community. Candidates nominate themselves on the forum or in Discord, and the DAO confirms them with a Snapshot vote. Every later change, whether a member steps down or someone new joins, goes through the same process. Members can be paid for their time through a stipend or bounty.
+
+If you'd like to serve on the committee, the forum is the place to raise it.
+
+What the GBC does
+
+What it funds
+
+How decisions are made
+
+Conflicts of interest
+
+Where the money comes from
+
+Members
+
+How members are chosen
+
+---
+
+## How to Contribute
+
+Source: https://arrowair.com/docs/contributing/
+
+Arrow is an open community. No gatekeeping here. Whether you're an engineer, designer, writer, or just curious, there's a way to get involved. Start below.
+Getting Started
+Everything you need to start contributing to Arrow. Read this first.
+How We Work
+Our async culture, decision-making processes, and how teams coordinate across time zones.
+Grants & Bounties
+Get paid to contribute. Browse open bounties and learn how to claim rewards.
+Meet Our Contributors
+Meet the people building Arrow and learn how to join the contributor program.
+
+---
+
+## Getting Started
+
+Source: https://arrowair.com/docs/contributing/intro
+
+Arrow is a global community building open-source aircraft. No gatekeeping, no approval process. If you want to contribute, you can start today.
+tip
+You don't need permission to start. Just communicate with the community so you stay aligned on what's actually needed.
+Read the docs
+Spend 20 minutes getting a basic picture of what Arrow is and how it operates before jumping into Discord or GitHub.
+
+What is Arrow? — Mission, structure, the short version
+
+Our Projects — Quiver, Spearhead, what's in development
+
+How We Work — Async culture and how decisions get made
+
+Why a DAO? — Why we're organized this way
+Join Discord
+Discord is where Arrow actually lives. Meetings, coordination, hardware updates, off-topic chatter. It all happens there. Drop into #community-chat and say hi.
+
+We hold regular community calls announced in the events tab. These are the fastest way to get a feel for the project and meet people. No agenda required to attend.
+Browse the DAO forum and YouTube
+Before jumping into work, read through some of the ongoing conversation.
+
+The DAO Forum is where governance proposals, grants, and project discussions are posted publicly. Reading through a few recent AIPs shows you how Arrow actually makes decisions and what's getting attention right now.
+
+The YouTube channel has flight test footage, build videos, and demos. Seeing the hardware fly makes the whole thing feel less abstract.
+Find something to work on
+Arrow needs help across a wide range of areas. You don't have to be an aerospace engineer.
+
+We regularly need people with skills in mechanical design and CAD, electronics and PCB work, software (embedded, web, companion computer, ground control), flight testing, documentation, and video production. If you have a skill and want to use it, there's probably something useful you can do.
+
+Don't have expensive tools? Most design work happens in software — CAD tools like Fusion 360 and OnShape have free tiers, and all electronics work uses open source tooling. For hardware, most builds can be done with basic workshop tools or on-demand services like local makerspaces and PCB fabricators.
+
+Not sure how much time you have? However much you can give. Some contributors are here daily; others drop in once a month. Both are genuinely valuable. Arrow works because small contributions compound.
+
+If you're not sure where to start, some genuinely easy first contributions: fix a typo in the docs, test a guide and report what's confusing, answer a question in Discord, or leave a comment on an open PR.
+
+For funded work, browse open bounties on the Bounty Board or the DAO Forum. If you want to build hardware, we loan out Quiver dev-kits to contributors developing attachments. See the Project Quiver docs for details.
+Sign the CLA
+One thing you do need before any PRs can be merged: sign the Contributor License Agreement. It takes about a minute and only needs to be done once.
+
+Sign the CLA
+Read the guides
+If you're contributing code or documentation, these are worth reading before you submit anything.
+
+Development Guide — Git workflow, branching conventions, commit style, local setup
+
+Writing Style Guide — How docs are written at Arrow
+
+Code Style Guides — Python, TypeScript, Rust conventions
+
+Brand Guidelines — Logos, colors, how to represent Arrow
+
+Tools:
+
+ToolWhat it's for
+
+DiscordChat, meetings, coordination
+
+GitHubCode, hardware designs, issues
+
+DAO ForumGovernance, grants, proposals
+
+Arrow DrivePresentations, brand assets
+Add your contributor profile (a good first PR)
+Adding your profile to the Contributors page is a solid first PR. It gets you through the full contribution workflow without any pressure, and it puts your name in the record.
+
+Copy the contributor template
+
+Go to the contributors directory on GitHub
+
+Click Add file, then Create new file
+
+Fill it out and open a PR against staging
+
+Questions? Ask in Discord.
+
+---
+
+## How We Work
+
+Source: https://arrowair.com/docs/contributing/how-we-work
+
+Arrow has no hierarchy in the traditional sense. There's no manager telling you what to work on, no approval chain before you can start something. If you see something that needs doing and you think you're the right person to do it, do it.
+
+The flip side is that you need to take initiative, communicate proactively, and hold yourself accountable.
+
+How work gets organized
+
+Work at Arrow is self-directed. Most organized work flows through three channels.
+
+Bounties are funded tasks posted on the DAO Forum. Complete one and have the work accepted, and you receive payment in ARROW tokens or USDC. Good starting point if you want a defined scope before diving in.
+
+Proposals are how contributors bring new ideas to the community. Have an idea - a new feature, a new project, a process change - write it up on the Forum. Significant proposals go through the AIP process and are voted on by token holders.
+
+Self-directed work is anything you take on because you think it matters. Fix a bug. Write a doc. Improve a process. You don't need permission - the expectation is that you communicate what you're doing so the community stays informed.
+
+Where things happen
+
+ToolWhat it's for
+
+DiscordDay-to-day chat, questions, coordination, community calls
+
+GitHubCode, hardware designs, issues, pull requests
+
+DAO ForumGovernance, grants, bounties, proposals
+
+SnapshotOn-chain voting
+
+Discord is home base - where the community lives, questions get answered, and informal decisions happen. But Discord is ephemeral. Anything important that happens there should be written up somewhere permanent: GitHub, the Forum, or the docs.
+
+GitHub is where the work lives. If you're working on something technical, it should have a corresponding issue or PR.
+
+The DAO Forum is for governance and funded work. Proposals, bounties, and formal decisions all happen there.
+
+Working async
+
+Most contributors work irregular hours across many time zones. Don't expect a 9-5 rhythm - expect bursts of focused work at unpredictable times.
+
+A few things that make this work:
+
+Write things down. If you made a decision, document it. If you changed direction, explain why. Don't assume a conversation counts if it only happened in Discord.
+
+Don't block on responses. Ask for what you need, then move on to other work while you wait.
+
+Give context. When you open a PR or post on the Forum, assume the reader hasn't been following your thought process. Give them enough to understand without asking follow-up questions.
+
+Set clear handoffs. If you're stepping away from something, say so and make it easy for someone else to pick up.
+
+Community calls happen regularly and are announced in Discord. They're the fastest way to get up to speed, raise something with the group, and meet people you haven't worked with asynchronously yet.
+
+How decisions get made
+
+Day-to-day decisions belong to whoever is doing the work. If you're building something, you make the calls about how to build it.
+
+Significant decisions - new projects, major changes, governance, treasury spending - go through the AIP process. Anyone can submit an AIP. They're discussed on the Forum and voted on by token holders.
+
+Conflicts are handled through the process described in the Code of Conduct.
+
+Staying aligned
+
+The main risk in a permissionless community is people building in different directions without realizing it. A few habits help:
+
+Say something before you start something significant. Post in Discord or the Forum before investing major effort in something new. Someone may already be working on it, or may have context that changes your approach.
+
+Share work in progress. Draft PRs, Forum posts, and Discord updates keep the community informed and invite feedback before work is finished.
+
+Show up consistently. Arrow works better when contributors are engaged over time, not just for a sprint.
+
+How work gets organized
+
+Where things happen
+
+Working async
+
+How decisions get made
+
+Staying aligned
+
+---
+
+## Glossary
+
+Source: https://arrowair.com/docs/reference/glossary
+
+The terms you'll meet across Arrow's docs, Discord, and governance, in plain words. Use the site search to jump to any of them from anywhere.
+
+The organization
+
+Arrow — A decentralized community building open-source aircraft in public, governed as a DAO. Aircraft first, DAO second.
+
+DAO (Decentralized Autonomous Organization) — An organization whose rules and treasury are controlled by its members through open voting rather than by a management chain. Arrow's decisions are made by $ARROW token holders.
+
+AIP (Arrow Improvement Proposal) — The formal mechanism for changing how Arrow works: contributor pay, project funding, mission, protocol design. Anyone can write one. See Arrow Improvement Proposals.
+
+$ARROW — Arrow's governance token: fixed 100M supply, used for voting, manufacturing bonds, and contributor compensation. See The $ARROW Token.
+
+GBC (Grants and Bounties Committee) — The elected body that reviews and releases contributor compensation, created by AIP-002.
+
+Snapshot — The platform where Arrow's governance votes happen, token-weighted and public. See Snapshot.
+
+Treasury — The DAO's pooled funds, deployed against budgets that governance approves. See Treasury.
+
+Bounty — A funded, defined-scope task anyone can claim, published on the bounty board.
+
+Grant — Ongoing funded work, typically through the Time Commitment Grant system from AIP-004, which sets five compensation levels.
+
+Projects Framework — The AIP-006 structure for DAO-funded projects: a named leader, a monthly budget cap, and public accountability before payment releases. The current lineup is on the Active Projects page.
+
+CLA (Contributor License Agreement) — The one-time agreement every contributor signs so the open-source licensing of Arrow's work stays clean. See Sign the CLA.
+
+Disciplines taxonomy — The community-approved set of nine categories and forty-three disciplines that tags bounties and contributor profiles with one shared vocabulary.
+
+The aircraft
+
+Quiver — Arrow's first completed aircraft: a modular open-source quadcopter, available as a devkit. See the Quiver docs.
+
+Quiver Mini — A lighter, lower-cost variant of Quiver, currently in design.
+
+Spearhead — Arrow's fixed-wing VTOL demonstrator, currently in development, pushing toward higher speeds and longer range. See the Spearhead docs.
+
+Caribou — Arrow's heavy-lift hexacopter for payload-heavy missions like agricultural spraying. See the Caribou docs.
+
+Longshot — A community-built lithium-ion battery pack to replace Quiver's commercial LiPo.
+
+Feather — An open fixed-wing UAV design, lightweight and built for community iteration.
+
+Devkit — A complete aircraft kit Arrow puts in builders' hands, for assembly, experimentation, and building attachments on top of.
+
+The technology
+
+VTOL / eVTOL — Vertical Takeoff and Landing aircraft; the "e" means electric. Arrow builds VTOL aircraft because they need minimal ground infrastructure.
+
+Fixed-wing VTOL — An aircraft that takes off and lands vertically but cruises on wings like a plane, gaining speed and range over a pure multicopter.
+
+ArduPilot / PX4 — The two major open-source autopilot software projects. Arrow aircraft fly on open flight stacks.
+
+Pixhawk — A family of open-standard flight controller hardware that runs ArduPilot or PX4.
+
+Flight controller — The onboard computer that keeps an aircraft stable and executes commands, running the autopilot software.
+
+ESC (Electronic Speed Controller) — The electronics that translate the flight controller's commands into motor speed.
+
+LiPo (Lithium polymer battery) — The common battery chemistry for electric aircraft, favored for high discharge rates.
+
+MTOW (Maximum Takeoff Weight) — The heaviest an aircraft is designed to be at takeoff, including payload and batteries.
+
+Airframe — The aircraft's physical structure: frame, arms, wings, and skin, everything except propulsion, electronics, and payload.
+
+Missing a term you had to look up elsewhere? That's a bug in this page. Open an issue or edit the page directly.
+
+The organization
+
+The aircraft
+
+The technology
