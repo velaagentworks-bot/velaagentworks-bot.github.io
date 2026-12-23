@@ -1,0 +1,102 @@
+# Arrow
+
+> Arrow is a global community designing and building open-source VTOL aircraft in public, from drones flying today toward affordable eVTOL travel.
+
+Starter llms.txt for Arrow maintainers: generated from live public page metadata on 2026-12-23. Links use the apex canonical host. This is a review draft hosted by Vela Agent Works, not a file deployed on arrowair.com.
+
+## Core
+
+- [What is Arrow?](https://arrowair.com/docs/overview/about-arrow): Arrow is a global community building open source aircraft, working toward a future of affordable, automated VTOL transport.
+- [Our Projects](https://arrowair.com/docs/overview/our-projects): An overview of Arrow's current and upcoming open source aircraft projects.
+- [Getting Started](https://arrowair.com/docs/overview/getting-started): New to Arrow? Find your path based on what you want to do.
+- [Engineering](https://arrowair.com/docs/overview/engineering): How Arrow engineers aircraft — tools, testing, and building hardware.
+- [Manufacturing at Arrow](https://arrowair.com/docs/overview/manufacturing): How Arrow coordinates open source hardware manufacturing through a decentralized network of community manufacturers.
+- [Welcome to the Arrow Documentation](https://arrowair.com/docs/): Arrow is a global open source community designing and building autonomous VTOL aircraft: hardware, software, and governance, all in the open. Anyone can contribute.
+
+## Projects
+
+- [Project Quiver](https://arrowair.com/quiver/): Arrow's 25 kg open-source quadcopter, available as a developer kit.
+- [Quiver SDK Developer Guide](https://arrowair.com/quiver/Develop-Attachments-Software/Quiver-SDK-Developer-Guide): Developer guidance for payload, software, and integration work (April 2026).
+- [Bill of Materials](https://arrowair.com/quiver/Manufacturing/BOM): Quality reference BOM for the Quiver Dev-Kit
+- [Pilot Handbook](https://arrowair.com/quiver/Operations/Pilot-Handbook): Quiver Dev-Kit
+- [First Flight Sequence & Checklist](https://arrowair.com/quiver/Operations/First-Flight-Checklist): Quiver Dev-Kit
+- [Firmware & Parameters](https://arrowair.com/quiver/Operations/Firmware-Parameters): Firmware files and parameter sets for configuring a Quiver Dev-Kit.
+- [Project Spearhead](https://arrowair.com/spearhead/): Arrow's fixed-wing VTOL demonstrator, in development.
+- [Spearhead Electrical Master Document](https://arrowair.com/spearhead/electrical-master): Doc ID: SPH-E-001
+- [Project Caribou](https://arrowair.com/caribou/): Arrow's heavy-lift hexacopter platform, in early development.
+- [System Architecture](https://arrowair.com/caribou/architecture): How Project Caribou is put together — airframe, propulsion, power, electronics, and avionics
+- [Electronics Overview](https://arrowair.com/caribou/electronics/): Overview of the Caribou custom electronics — CBC, C90D, and CMAIN boards
+- [Fusion 360 Workspace — Project Caribou](https://arrowair.com/caribou/fusion/): CAD folder structure for Project Caribou.
+
+## Grants and bounties
+
+- [Bounty Board](https://arrowair.com/bounty/): Open paid tasks; complete a bounty to earn USDC or $ARROW tokens.
+- [Contribute & Earn](https://arrowair.com/bounty/about): Arrow is an open community. Anyone can contribute, whether you're an engineer, designer, writer or researcher. Bounties and grants are the two main ways to get paid for your work.
+- [What are Bounties?](https://arrowair.com/bounty/bounties/what-are-bounties): Bounties are paid tasks open to anyone in the Arrow community. They are how Arrow gets real work done without a traditional hiring process, covering everything from hardware design to software tooling to community content.
+- [How to Claim a Bounty](https://arrowair.com/bounty/bounties/how-to-claim): Before you start
+- [Previous Bounties](https://arrowair.com/bounty/bounties/previous-bounties): Completed and closed bounties are archived here once they have been paid out.
+- [Creating Bounties](https://arrowair.com/bounty/creating-bounties): *This page is for core contributors and project leads who post bounties. If
+- [Grants](https://arrowair.com/bounty/grants/): Arrow grants fund meaningful contributions to the project: engineering work, research, tooling, documentation and more. Unlike bounties (which are scoped tasks with fixed payouts), grants are for larger, self-directed proposals where you define the scope and timeline.
+- [How to Apply for a Grant](https://arrowair.com/bounty/grants/how-to-apply): Before you apply
+- [Previous Grants](https://arrowair.com/bounty/grants/previous-grants): A record of grants awarded to the Arrow community.
+- [Grants & Bounties](https://arrowair.com/docs/contributing/grants-bounties): How Arrow funds contributor work through grants and bounties.
+
+## Governance
+
+- [Governance](https://arrowair.com/docs/governance/): How Arrow governs itself as a decentralized autonomous organization.
+- [The Arrow Constitution](https://arrowair.com/docs/governance/constitution): The foundational document governing Arrow DAO — ratified June 2024.
+- [Grants & Bounties Committee](https://arrowair.com/docs/governance/gbc): What the Grants & Bounties Committee does, who sits on it, and how members are chosen.
+- [Arrow Improvement Proposals](https://arrowair.com/docs/governance/aips/): Arrow Improvement Proposals — the formal process for changing Arrow DAO.
+- [The AIP Process](https://arrowair.com/docs/governance/aips/aip-process): The AIP lifecycle — from draft to final.
+- [Submit an AIP](https://arrowair.com/docs/governance/aips/submit-an-aip): Step-by-step guide to writing and submitting an AIP.
+- [AIP Index](https://arrowair.com/docs/governance/aips/aip-index): Index of all Arrow Improvement Proposals, listed live from the dao-aips repository.
+- [The $ARROW Token](https://arrowair.com/docs/governance/arrow-token): The $ARROW token — supply, utilities, treasury deployment, and roadmap under AIP-010.
+- [Treasury](https://arrowair.com/docs/governance/core/treasury): Arrow DAO treasury — holdings, management, and how funds are spent.
+- [Legal Structure](https://arrowair.com/docs/governance/legal-structure): How Arrow DAO exists in the legal world — the Wyoming nonprofit association that lets the DAO sign contracts, hold assets, and file taxes.
+- [Active Project List](https://arrowair.com/docs/governance/active-project-list): A list of Arrow's currently active projects and initiatives.
+- [DAO Resources](https://arrowair.com/docs/governance/dao-resources): Where Arrow talks, decides, holds its funds and builds, with links to each.
+- [DAO Voting](https://arrowair.com/docs/governance/good-to-know/dao-voting): Arrow's on-chain voting history — treasury, project funding, and governance decisions.
+- [Why a DAO?](https://arrowair.com/docs/governance/why-a-dao): What is a DAO, and why we believe it is the best model for Arrow's mission of building open-source aerial infrastructure for humanity.
+- [Snapshot (DAO Votes)](https://arrowair.com/docs/reference/snapshot): Arrow DAO voting on Snapshot, with the current proposals listed live.
+- [Token Contracts](https://arrowair.com/docs/reference/contracts/): The ARROW token and the vesting contracts contributors were paid through, and where to find them.
+- [API Reference](https://arrowair.com/docs/reference/contracts/api/): Functions, events and deployed addresses for the ARROW token and the vesting escrows contributors were paid through.
+
+## Community and contributing
+
+- [The Arrow Community](https://arrowair.com/docs/community/): Meet the Arrow community — who we are, why we're here, and how to get involved.
+- [Community Values](https://arrowair.com/docs/community/community-values): The values that guide the Arrow community.
+- [Contributor Disciplines](https://arrowair.com/docs/community/disciplines): The shared taxonomy of contributor disciplines used across Arrow's bounty board, contributor map, and project tooling.
+- [Calls & Events](https://arrowair.com/docs/community/community-calls): Arrow community calls, the weekly schedule, how to join, and what to expect.
+- [Discord Guide](https://arrowair.com/docs/community/discord-guide): How to get started on Discord and navigate the Arrow community server.
+- [DAO Forum](https://arrowair.com/docs/community/forum): Arrow's DAO forum, where proposals, project updates and governance discussions are posted.
+- [Contributor Map](https://arrowair.com/docs/community/contributor-map): Arrow contributors around the world — see who's where, and put yourself on the map.
+- [Growth & Marketing](https://arrowair.com/docs/community/growth-marketing): How Arrow shares its work in public, where to follow along, and how you can help spread the word.
+- [Working Async](https://arrowair.com/docs/community/working-async): How Arrow contributors work asynchronously across time zones.
+- [How to Contribute](https://arrowair.com/docs/contributing/): Arrow is an open community. No gatekeeping here. Whether you're an engineer, designer, writer, or just curious, there's a way to get involved. Start below.
+- [Getting Started](https://arrowair.com/docs/contributing/intro): A step-by-step guide to getting oriented and making your first contribution to Arrow.
+- [How We Work](https://arrowair.com/docs/contributing/how-we-work): How Arrow contributors collaborate — async-first, open source, and community-driven.
+- [Code of Conduct](https://arrowair.com/docs/guides/code-of-conduct): How we expect people to work together at Arrow — a permissionless, open-source community building the future of air travel.
+- [Sign CLA](https://arrowair.com/docs/guides/sign-cla): Sign Arrow's Contributor License Agreement to contribute to our open source projects.
+- [Development Guide](https://arrowair.com/docs/guides/development-guide): Technical guidelines for contributing to Arrow's GitHub repositories — Git workflow, commit signing, and build tooling.
+- [GitHub Guide](https://arrowair.com/docs/guides/github-guide): A guide to using GitHub for Arrow contributions.
+- [Writing Style Guide](https://arrowair.com/docs/guides/style-guides/writing): The writing style guide sets standards and processes for writing and
+- [Python 3 Style Guide](https://arrowair.com/docs/guides/style-guides/python3): View the sidebar (right) for the rapid navigation.
+- [TypeScript Style Guide](https://arrowair.com/docs/guides/style-guides/typescript): View the sidebar (right) for the rapid navigation.
+- [Arrow Brand](https://arrowair.com/docs/contributing/arrow-brand): Arrow brand guidelines, assets, and usage.
+
+## Reference
+
+- [Glossary](https://arrowair.com/docs/reference/glossary): Definitions for the terms you'll meet across Arrow's docs, Discord, and governance.
+- [Changelog](https://arrowair.com/docs/changelog): A running summary of what's been improved, discussed, and edited across the Arrow docs — published every second Tuesday.
+- [Blog](https://arrowair.com/blog): Blog
+- [Search the documentation](https://arrowair.com/search)
+
+## Optional
+
+- [Privacy Policy](https://arrowair.com/privacy-policy)
+- [Terms of Service](https://arrowair.com/terms-of-service)
+
+## Notes for maintainers
+
+- Excluded from this draft: tag index pages, placeholder contributor template `_template`, and individual contributor profiles.
+- Suggested next step: check section wording and add any missing project subpages before deploying at `/llms.txt`; the full version at `/llms-full.txt` should cover all durable content URLs, not tag pages or placeholders.
